@@ -1,9 +1,10 @@
-import React from 'react'
+import Home from "./components/Home"
 
 const App = () => {
   return (
     <div>
-      <h1>Mounika  Burri</h1>
+      <h1>Welcome to React</h1  >
+      <Home />
     </div>
   )
 }
